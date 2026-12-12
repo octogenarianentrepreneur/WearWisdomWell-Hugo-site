@@ -2,6 +2,43 @@
 
 POSTS = [
     {
+        "slug": "gifts-for-grandpa-who-has-everything",
+        "title": "Gifts for Grandpa Who Has Everything",
+        "seo_title": "Gifts for Grandpa Who Has Everything",
+        "desc": ("Gift ideas for grandpa and older men who have everything: understated tees on faith, "
+                 "wisdom and dry wit, from a shop founded by an octogenarian."),
+        "date": "2026-12-04",
+        "image": "old-and-wise-tee-1.jpg",
+        "body": """
+<p>Ask Grandpa what he wants for Christmas and you'll get the same answer every year: nothing, he has everything he needs. He's probably right. After seventy or eighty years he has the tools, the recliner and more coffee mugs than cabinet space.</p>
+<p>What he doesn't have much of is a shirt that sounds like him. Something that nods to what he believes, what he's learned and the dry sense of humor the grandkids are only starting to catch.</p>
+
+<h2>Why we know this grandpa</h2>
+<p>WearWisdomWell was founded by an octogenarian entrepreneur, after decades in farming, finance and real estate. Every design starts with the same question: what does this quietly communicate? So these aren't shirts that poke fun at getting older. They're shirts a man who has earned his opinions would actually choose for himself.</p>
+
+<h2>For the grandpa whose faith runs deep</h2>
+{p:old-and-wise-tee}
+<p>"The reason I'm old and wise is because God protected me when I was young and foolish." Read the big lines and it's a joke. Read the small gold one and it's a thank-you. It fits the man who can laugh about what he did at nineteen, and knows Who kept him in one piece.</p>
+{p:answer-to-one-tee}
+<p>What would Dad say? What would Jesus do? What would AI suggest? Grandpa has heard all three, and the line beneath them settles who gets the last word. A thoughtful pick for the patriarch who still gives the best advice at the table.</p>
+
+<h2>For the grandpa who has heard it all</h2>
+{p:with-all-due-respect-tee}
+<p>A courteous exit, set in type. For the man who outgrew the need to win every argument years ago and would rather spend his time with people who know his character.</p>
+{p:know-more-than-i-say-tee}
+<p>Three quiet lines for the grandfather who listens first, speaks last and notices more than anyone realizes.</p>
+
+<h2>For the grandpa who loves his country</h2>
+{p:united-since-1776-tee}
+<p>Fifty states, one flag and the motto Out of Many, One. A keepsake from the year the country turned 250, for a man who remembers a good share of those years himself.</p>
+
+<h2>Sizing and timing for Christmas</h2>
+<p>Most of these are printed on Comfort Colors 1717, a soft, relaxed cotton tee, in sizes S to 4XL. His usual size is the safe choice, and a wrong size can be exchanged within 30 days. Each shirt is made to order, so allow 3–5 business days before it ships and about a week in transit. Two shirts reach the $35 free-shipping line in the US: one for Grandpa, one for the son who's turning into him.</p>
+<p>For more ideas, see our <a href="/blog/christmas-gifts-for-the-quiet-man/">Christmas gifts for the quiet man</a> or browse {c:reflective-faith}.</p>
+<p class="sig">Wit for those wise enough to wear it.</p>
+""",
+    },
+    {
         "slug": "christmas-gifts-for-the-quiet-man",
         "title": "Christmas Gifts for the Man Who Says Little",
         "seo_title": "Christmas Gifts for the Quiet Man: Understated Shirts He'll Wear",

@@ -115,7 +115,7 @@ def build_home():
     posts = "".join(post_teaser(x) for x in POSTS[:3])
     body = f"""
 <section class="hero">
-<h1>Subtle statements for people who don't need to argue.</h1>
+<h1>Subtle graphic t-shirts for people who don't need to argue.</h1>
 <p class="lede">Understated graphic tees on faith, country and dry wit — set in quiet type on deep, washed cotton. For the one who'd rather be understood than seen.</p>
 <p class="order-by" style="background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:6px;padding:10px 14px;margin:14px 0"><strong>Ordering now? It will most likely arrive after Christmas (US).</strong> Each shirt is printed to order. A late gift still says what it meant to say.</p>
 <p><a class="btn" href="/shop/">Browse the shirts</a> <a class="btn ghost" href="/blog/christmas-gifts-for-the-quiet-man/">Christmas gift guide</a></p>

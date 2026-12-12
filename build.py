@@ -14,6 +14,23 @@ EMAIL = "info@OctogenarianEntrepreneur.com"
 SHOP = "https://www.etsy.com/shop/WearWisdomWell"
 TODAY = "2026-11-11"
 GSV = "jnafY7VISnOXmhaeEXjdmL3bXL-lo9X2uV0H3y7feqE"
+META_PIXEL = """<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1557942744060731');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1557942744060731&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->"""
 
 E = html.escape
 COLL = {c["slug"]: c for c in COLLECTIONS}
@@ -60,6 +77,7 @@ def page(path, title, desc, body, *, og_image=None, ld=None, og_type="website", 
 <link rel="stylesheet" href="/style.css">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-TFHQS1BSD1"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-TFHQS1BSD1');</script>
+{META_PIXEL}
 {ld_html}
 </head><body>
 <div class="ship-bar">Free US shipping on orders of $35 or more · 30-day size exchanges</div>
@@ -74,7 +92,7 @@ def page(path, title, desc, body, *, og_image=None, ld=None, og_type="website", 
 <p class="small">Family-owned. Shirts printed on demand by Printify; checkout and payment are handled securely by Etsy.</p>
 <p class="small">© 2026 WearWisdomWell — <a href="mailto:{EMAIL}">{EMAIL}</a></p>
 </div></footer>
-<script>document.addEventListener('click',e=>{{const b=e.target.closest('a[data-etsy]');if(b&&window.gtag){{gtag('event','buy_on_etsy',{{etsy_listing_id:b.dataset.etsy,item_name:b.dataset.name,transport_type:'beacon'}});}}}});</script>
+<script>document.addEventListener('click',e=>{{const b=e.target.closest('a[data-etsy]');if(b&&window.gtag){{gtag('event','buy_on_etsy',{{etsy_listing_id:b.dataset.etsy,item_name:b.dataset.name,transport_type:'beacon'}});}}if(b&&window.fbq){{fbq('track','InitiateCheckout');}}}});</script>
 <script>document.addEventListener('click',e=>{{const t=e.target.closest('[data-swap]');if(!t)return;e.preventDefault();const m=document.getElementById('main-photo');m.src=t.dataset.swap;m.alt=t.querySelector('img').alt;document.querySelectorAll('[data-swap]').forEach(x=>x.classList.toggle('on',x===t));}});</script>
 </body></html>"""
     dest = DIST / path.lstrip("/") / "index.html" if path.endswith("/") else DIST / path.lstrip("/")

@@ -126,7 +126,7 @@ def build_home():
 <div class="colls">{colls}</div>
 <section class="promise">
 <div><h3>Made when you order</h3><p>Printed on demand, so nothing sits in a warehouse. Ships in 3–5 business days.</p></div>
-<div><h3>Checkout on Etsy</h3><p>Every Buy button opens the exact shirt on our Etsy shop, with Etsy Purchase Protection.</p></div>
+<div><h3>Checkout on Etsy</h3><p>Every Buy button opens the exact shirt on our Etsy shop, with Etsy Purchase Protection. Rated ★★★★★ 5.0 by our Etsy buyers.</p></div>
 <div><h3>Free US shipping at $35</h3><p>That's two shirts — one to keep, one for the friend who shares your outlook.</p></div>
 </section>
 <h2 class="section">From the journal</h2>
@@ -200,6 +200,7 @@ def build_products():
 <p class="price">{price_line}</p>
 <a class="btn buy" href="{etsy(p)}" data-etsy="{p['etsy_id']}" data-name="{E(p['short'])}">See sizes &amp; buy on Etsy</a>
 <p class="small">Opens this shirt on our Etsy shop. Checkout, payment and Etsy Purchase Protection are handled by Etsy.</p>
+<p class="small">★★★★★ <strong>5.0 stars on Etsy</strong> — “Exceeded expectations.” Two shirts reach $35 and ship free in the US.</p>
 {paras}
 <p class="close">{E(p["close"])}</p>
 <h2 class="h3">Details</h2>
